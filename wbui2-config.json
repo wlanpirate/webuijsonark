@@ -1,0 +1,93 @@
+{
+    "WBUI2": {
+        "settings": {
+            "openbutton": 1,
+            "hideicon": true,
+            "hideiconafter": 10,
+            "iconurl": "https://i.imgur.com/OZ6xOjY.png",
+            "disableicontext": false,
+            "iconposition": 0,
+            "icontextcolor": 0,
+            "openonstart": true,
+            "openonstartonlynewplayers": false,
+            "updateinterval": 24
+        },
+        "tabs": [
+            {
+                "layout": 1,
+                "buttontext": "<RichColor Color=\"1,0,0,1\">1 Box layout</>",
+                "imageurl": "https://i.imgur.com/mGt3cAF.png",
+                "content": [
+                    {
+                        "title": "Welcome to super ark",
+                        "text": "<TextStyle.Red>join the discord or you could die irl</> "
+                    }
+                ]
+            },
+            {
+                "layout": 2,
+                "buttontext": "2 Box layout",
+                "imageurl": "https://i.imgur.com/mGt3cAF.png",
+                "content": [
+                    {
+                        "title": "Left title",
+                        "text": "This text goes into the left box"
+                    },
+                    {
+                        "title": "Right title",
+                        "text": "This text goes into the right box"
+                    }
+                ]
+            },
+            {
+                "layout": 3,
+                "buttontext": "3 Box layout",
+                "imageurl": "https://i.imgur.com/mGt3cAF.png",
+                "content": [
+                    {
+                        "title": "Left title",
+                        "text": "This text goes into the left box"
+                    },
+                    {
+                        "title": "Top right title",
+                        "text": "This text goes into the top right box"
+                    },
+                    {
+                        "title": "Bottom right title",
+                        "text": "This text goes into the bottom right box"
+                    }
+                ]
+            },
+            {
+                "layout": 4,
+                "buttontext": "4 Box layout",
+                "imageurl": "https://i.imgur.com/mGt3cAF.png",
+                "content": [
+                    {
+                        "title": "Top left title",
+                        "text": "<TextStyle.Orange>This text goes into the top left box</>"
+                    },
+                    {
+                        "title": "<TextStyle.Green>Top right title</>",
+                        "text": "<TextStyle.Violet>This text goes into the top right box</>"
+                    },
+                    {
+                        "title": "<TextStyle.Blue>Bottom left title</>",
+                        "text": "<TextStyle.Red>This text goes into the bottom left box</>"
+                    },
+                    {
+                        "title": "<TextStyle.Yellow>Bottom right title</>",
+                        "text": "<TextStyle.White>This text goes into the bottom right box</>"
+                    }
+                ]
+            }
+        ],
+        "links": [
+            {
+                "text": "<RichColor Color=\"1,0,0,1\">discord</>",
+                "url": "https://discord.gg/BynVjaMVKF"
+            }
+        ],
+        "version": 2
+    }
+}
